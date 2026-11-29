@@ -15,6 +15,8 @@ No está pensado para un único curso: Claude Academy ofrece decenas de cursos (
 
 | Ruta | Descripción |
 |---|---|
+| [progreso.md](progreso.md) | Seguimiento de cursos empezados, en curso y completados |
+| [cursos/claude-platform-101/](cursos/claude-platform-101/) | Notas, recursos y ejercicios de Claude Platform 101 (en curso) |
 | [weather-agent/](weather-agent/) | Agente del tiempo en TypeScript con el SDK de Anthropic (Claude Platform 101, lección 13) |
 | [Lighthouse y competidores.md](<Lighthouse y competidores.md>) | Qué es Lighthouse, para qué se usa y alternativas |
 | [Puppeteer Comparativa de Competidores.xlsx](<Puppeteer Comparativa de Competidores.xlsx>) | Tabla comparativa de Puppeteer y otras herramientas de automatización de navegador |
@@ -51,7 +53,7 @@ Cada ejecución llama a la API y consume crédito. El fichero `.env` está exclu
 
 ## Estructura propuesta
 
-Organización prevista para los próximos cursos; `progreso.md` y `cursos/` todavía no existen.
+Organización que siguen los cursos (ya en uso para `claude-platform-101`).
 
 ```
 .
