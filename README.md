@@ -18,6 +18,7 @@ No está pensado para un único curso: Claude Academy ofrece decenas de cursos (
 | [progreso.md](progreso.md) | Seguimiento de cursos empezados, en curso y completados |
 | [cursos/claude-platform-101/](cursos/claude-platform-101/) | Notas, recursos y ejercicios de Claude Platform 101 (en curso) |
 | [weather-agent/](weather-agent/) | Agente del tiempo en TypeScript con el SDK de Anthropic (Claude Platform 101, lección 13) |
+| [agent-template/](agent-template/) | Plantilla de agente genérico para la Claude Platform (Managed Agents), base para crear agentes nuevos |
 | [Lighthouse y competidores.md](<Lighthouse y competidores.md>) | Qué es Lighthouse, para qué se usa y alternativas |
 | [Puppeteer Comparativa de Competidores.xlsx](<Puppeteer Comparativa de Competidores.xlsx>) | Tabla comparativa de Puppeteer y otras herramientas de automatización de navegador |
 

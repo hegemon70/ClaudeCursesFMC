@@ -1,0 +1,9 @@
+# Entorno (contenedor) donde se ejecutan las herramientas del agente.
+# Red "limited": sin salida a internet salvo lo que se permita aquí.
+name: agente-generico-env            # TODO: renombrar junto con la carpeta
+config:
+  type: cloud
+  networking:
+    type: limited
+    allow_package_managers: true     # permite instalar paquetes de npm, PyPI, etc.
+    # allowed_hosts: [api.ejemplo.com]  # hosts extra a los que puede llegar el contenedor
